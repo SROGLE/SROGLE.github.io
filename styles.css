@@ -1,1 +1,16 @@
 /* css styles */
+
+/* Resume entries: title on the left, location/dates on the right (stacks on narrow screens) */
+.entry > p {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+  margin-bottom: 0.25rem;
+}
+.entry-meta {
+  font-style: italic;
+  opacity: 0.8;
+  white-space: nowrap;
+}

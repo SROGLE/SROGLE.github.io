@@ -1,91 +1,89 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Spencer Ogle"
+subtitle: "Resume"
+toc: false
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
-</div>
+<!-- Contact line: LinkedIn / GitHub only. Do not add a phone number. -->
+[LinkedIn](https://www.linkedin.com/in/spencer-ogle-62a66339b) | [GitHub](https://github.com/SROGLE)
 
+## Summary
 
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Data science student at BYU-Idaho focused on Python, SQL, and machine learning, with hands-on experience building predictive models and relational databases. Seeking entry-level data engineering or AI engineering roles.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+::: {.entry}
+[**Brigham Young University–Idaho** · Bachelor of Science in Data Science]{.entry-title} [Rexburg, ID · Expected December 2028]{.entry-meta}
+:::
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- **Relevant coursework:** Data Science Programming (DS250), Intro to Statistics with R, Programming with Classes (CSE 210), Discrete Mathematics
 
-- Sizar
+::: {.entry}
+[**DataCamp** · SQL Associate Certification]{.entry-title} [December 2025]{.entry-meta}
+:::
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Skills
 
-- Fellow
+- **Languages:** Python, SQL, R, C#, HTML/CSS
+- **Data / ML:** Polars, pandas, scikit-learn, data wrangling, cross-validation, ggplot
+- **Tools:** Tableau, Excel, Git/GitHub, VS Code, Quarto
+- **Other:** Salesforce, HubSpot, DaVinci Resolve
 
+## Projects
 
+::: {.entry}
+[**League of Legends Win Prediction** · [GitHub](https://github.com/SROGLE/league-early-game)]{.entry-title} [Python, scikit-learn]{.entry-meta}
+:::
 
-## Awards
+- Predicted blue-side wins from 10-minute stats across ~9,900 Diamond ranked games
+- Repeated cross-validation averaged ~73% accuracy, matching the dataset author's benchmark; gold lead was the strongest predictor
 
-`2012`
-President, *Royal Society*, London, UK
+::: {.entry}
+[**Steam Achievements Database**]{.entry-title} [SQL]{.entry-meta}
+:::
 
-Associate, *French Academy of Science*, Paris, France
+- Designed a 12+ table relational database for buying and trading items unlocked from achievements
+- Wrote insert queries and updated data weekly
 
+::: {.entry}
+[**Scholarship Finder**]{.entry-title} [In progress]{.entry-meta}
+:::
 
+- Web app that finds scholarships, matches them to a student profile, tracks applications, and helps with essays
 
-## Publications
+## Experience
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+::: {.entry}
+[**Becklar LLC** · Video Team Mentor]{.entry-title} [Rexburg, ID · December 2026 – Present]{.entry-meta}
+:::
 
-### Journals
+::: {.entry}
+[Video Monitor Operator]{.entry-title} [August 2026 – December 2026]{.entry-meta}
+:::
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+- Monitor video alarms across 1,000+ sites per week, handling 30–50 alarms per hour
+- Track calls and police dispatches in Excel, reviewed weekly with a coach to improve performance
+- Write incident reports and coordinate with clients and police on verified activity
 
-`1669`
-Lectiones opticæ.
+::: {.entry}
+[**Spark Driver (Walmart)** · Delivery Driver]{.entry-title} [Rexburg, ID · February 2025 – January 2026]{.entry-meta}
+:::
 
-etc. etc. etc.
+::: {.entry}
+[**General Dynamics Mission Systems** · Material Handler]{.entry-title} [Scottsdale, AZ · October 2023 – May 2024]{.entry-meta}
+:::
 
-### Patents
+- Managed $500K+ in inventory at 99% accuracy; logged data and coordinated across departments to ship on time
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+::: {.entry}
+[**Radix Solar** · Door-to-Door Sales]{.entry-title} [Phoenix, AZ · June 2023 – October 2023]{.entry-meta}
+:::
 
+- Maintained 50+ client records and hit 120% of monthly targets
 
-## Occupation
+::: {.entry}
+[**The Church of Jesus Christ of Latter-day Saints**, California Sacramento Mission · Volunteer Missionary Leader]{.entry-title} [Sacramento, CA · September 2021 – June 2022]{.entry-meta}
+:::
 
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- 2,000+ service hours; led teaching and served on a social media team producing video content
